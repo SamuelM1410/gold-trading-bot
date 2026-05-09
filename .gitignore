@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime outputs
+database/*.db
+database/*.db-*
+database/*.json
+logs/
+data/*.csv
+analysis/*.html
+analysis/*.csv
+analysis/*.md
+trading-bot/analysis/*.csv
+
+# OS/editor
+.DS_Store
+.vscode/
